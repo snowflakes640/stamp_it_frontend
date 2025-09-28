@@ -1,0 +1,5 @@
+{
+  "name": "Video Content Search",
+  "description": "An application to upload a video, get it transcribed, and search for specific content within the video by jumping to relevant timestamps.",
+  "requestFramePermissions": []
+}
