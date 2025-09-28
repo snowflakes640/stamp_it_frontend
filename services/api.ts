@@ -1,8 +1,8 @@
 
 import type { QueryResult, UploadResponse } from '../types';
 
-// In a real application, this would be an environment variable
-const API_BASE_URL = 'http://localhost:5000';
+// Load API base URL from Vite environment variable
+const API_BASE_URL = import.meta.env.VITE_API_BASE_URL;
 
 export async function uploadVideo(file: File): Promise<UploadResponse> {
     const formData = new FormData();
